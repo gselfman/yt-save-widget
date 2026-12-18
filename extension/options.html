@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Настройки YT Save Widget</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Настройки скачивания</h1>
+      <p class="lead">Кнопка на странице YouTube использует эти параметры.</p>
+
+      <section>
+        <h2>Качество</h2>
+        <label><input type="radio" name="quality" value="highest" /> Самое высокое</label>
+        <label><input type="radio" name="quality" value="normal" /> Нормально — до 720p</label>
+        <label><input type="radio" name="quality" value="low" /> Низкое — до 360p</label>
+      </section>
+
+      <section>
+        <h2>Формат</h2>
+        <label><input type="radio" name="format" value="mp4" /> Видео MP4 (H.264 + AAC)</label>
+        <label><input type="radio" name="format" value="mp3" /> Звук MP3</label>
+      </section>
+
+      <p id="saved" class="saved" hidden>Сохранено</p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "YT Save Widget",
+  "version": "1.1.0",
+  "description": "Скачивание роликов YouTube в MP4 или MP3 с выбранным качеством.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsqohZKPhI89gaNcXdWLAwrkBMEYhGwl1xOcH5CyopyHvY/HUwpgdf/BiTIQDVV9sf6LDPKhbnRniAL19FnzAGNDqI4yLFKEWyuzRWsj2d7qihd9FGgGlNCmmim+B6/AdVM6PeIkUtq2bWOgBXaToLONIOkY7y4r7X4BWQK7n+xus2qzI4/PLBehFGfzoeFfZnqm9eOIWWMShUG/9Dchg7JBW4FKRbehR9wQ/isF1XQNnNpV7KZadHsIlBNZEt0nva5Pe5mVj5ybwQm+//jQ2Mwi/G5Q0KL9epWsBBFQKTIc58pF1yQ6LRzKq+ORRa/Nhnhphz6tryMTMaqUuxvDfuQIDAQAB",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "YT Save Widget",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["nativeMessaging", "storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

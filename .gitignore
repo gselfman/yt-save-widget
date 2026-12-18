@@ -1,0 +1,9 @@
+native-host/.venv/
+native-host/host.sh
+native-host/extension.pem
+native-host/extension_key.txt
+native-host/__pycache__/
+dist/
+.DS_Store
+*.pyc
+
